@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/exam-agent-v2/main/assets/banner.svg" alt="Exam Agent 2.0" width="100%"/></p>
+
 # Autonomous Exam Proctoring & Grading Agent 2.0
 
 An intelligent, multi-tool autonomous proctoring and grading platform.  
